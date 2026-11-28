@@ -848,5 +848,10 @@
     "name": "Vesperquill Cascade Weighing",
     "complexity": "medium",
     "createdAt": "28.11.2026"
+  },
+  {
+    "name": "Cinderpetal Lantern Equilibrium",
+    "complexity": "medium",
+    "createdAt": "28.11.2026"
   }
 ]
