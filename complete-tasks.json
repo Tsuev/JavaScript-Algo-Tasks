@@ -843,5 +843,10 @@
     "name": "Thornlight Relay Weaving",
     "complexity": "medium",
     "createdAt": "27.11.2026"
+  },
+  {
+    "name": "Vesperquill Cascade Weighing",
+    "complexity": "medium",
+    "createdAt": "28.11.2026"
   }
 ]
