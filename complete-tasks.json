@@ -858,5 +858,10 @@
     "name": "Sundew Lattice Routing",
     "complexity": "medium",
     "createdAt": "29.11.2026"
+  },
+  {
+    "name": "Snowdrift Beacon Rotation",
+    "complexity": "hard",
+    "createdAt": "29.11.2026"
   }
 ]
