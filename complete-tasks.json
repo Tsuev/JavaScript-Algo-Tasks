@@ -868,5 +868,10 @@
     "name": "Glimmergale Kite Tethering",
     "complexity": "hard",
     "createdAt": "29.11.2026"
+  },
+  {
+    "name": "Mistglass Ripple Reordering",
+    "complexity": "medium",
+    "createdAt": "30.11.2026"
   }
 ]
