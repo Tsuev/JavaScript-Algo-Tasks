@@ -878,5 +878,10 @@
     "name": "Amberveil Quorum Restoration",
     "complexity": "hard",
     "createdAt": "30.11.2026"
+  },
+  {
+    "name": "Owlspire Beacon Grading",
+    "complexity": "hard",
+    "createdAt": "02.12.2026"
   }
 ]
