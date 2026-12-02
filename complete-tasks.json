@@ -883,5 +883,10 @@
     "name": "Owlspire Beacon Grading",
     "complexity": "hard",
     "createdAt": "02.12.2026"
+  },
+  {
+    "name": "Rimehollow Ice Floe Bridging",
+    "complexity": "medium",
+    "createdAt": "02.12.2026"
   }
 ]
