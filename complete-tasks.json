@@ -893,5 +893,10 @@
     "name": "Cinderlily Tide Ledger",
     "complexity": "medium",
     "createdAt": "02.12.2026"
+  },
+  {
+    "name": "Paper Lantern Fleet Routing",
+    "complexity": "medium",
+    "createdAt": "03.12.2026"
   }
 ]
