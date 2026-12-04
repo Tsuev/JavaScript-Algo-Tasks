@@ -908,5 +908,10 @@
     "name": "Sablewing Parcel Relay",
     "complexity": "medium",
     "createdAt": "04.12.2026"
+  },
+  {
+    "name": "Glintmoss Reservoir Balancing",
+    "complexity": "medium",
+    "createdAt": "04.12.2026"
   }
 ]
