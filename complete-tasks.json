@@ -898,5 +898,10 @@
     "name": "Paper Lantern Fleet Routing",
     "complexity": "medium",
     "createdAt": "03.12.2026"
+  },
+  {
+    "name": "Glimmerhive Brood Partitioning",
+    "complexity": "medium",
+    "createdAt": "04.12.2026"
   }
 ]
