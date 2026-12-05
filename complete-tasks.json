@@ -918,5 +918,10 @@
     "name": "Morrowglass Beacon Reconciliation",
     "complexity": "hard",
     "createdAt": "05.12.2026"
+  },
+  {
+    "name": "Duskwillow Lantern Convergence",
+    "complexity": "hard",
+    "createdAt": "05.12.2026"
   }
 ]
