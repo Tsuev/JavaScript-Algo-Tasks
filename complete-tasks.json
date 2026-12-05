@@ -913,5 +913,10 @@
     "name": "Glintmoss Reservoir Balancing",
     "complexity": "medium",
     "createdAt": "04.12.2026"
+  },
+  {
+    "name": "Morrowglass Beacon Reconciliation",
+    "complexity": "hard",
+    "createdAt": "05.12.2026"
   }
 ]
