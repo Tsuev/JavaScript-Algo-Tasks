@@ -933,5 +933,10 @@
     "name": "Nettlewind Signal Weaving",
     "complexity": "medium",
     "createdAt": "06.12.2026"
+  },
+  {
+    "name": "Yarrowglen Cipher Rotation",
+    "complexity": "medium",
+    "createdAt": "06.12.2026"
   }
 ]
