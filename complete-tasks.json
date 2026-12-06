@@ -923,5 +923,10 @@
     "name": "Duskwillow Lantern Convergence",
     "complexity": "hard",
     "createdAt": "05.12.2026"
+  },
+  {
+    "name": "Vesperfern Mirror Auditing",
+    "complexity": "medium",
+    "createdAt": "06.12.2026"
   }
 ]
