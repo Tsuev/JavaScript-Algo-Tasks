@@ -928,5 +928,10 @@
     "name": "Vesperfern Mirror Auditing",
     "complexity": "medium",
     "createdAt": "06.12.2026"
+  },
+  {
+    "name": "Nettlewind Signal Weaving",
+    "complexity": "medium",
+    "createdAt": "06.12.2026"
   }
 ]
