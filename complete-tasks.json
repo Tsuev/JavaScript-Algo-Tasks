@@ -938,5 +938,10 @@
     "name": "Yarrowglen Cipher Rotation",
     "complexity": "medium",
     "createdAt": "06.12.2026"
+  },
+  {
+    "name": "Opalcurrent Weir Balancing",
+    "complexity": "medium",
+    "createdAt": "07.12.2026"
   }
 ]
