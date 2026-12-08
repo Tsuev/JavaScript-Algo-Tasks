@@ -948,5 +948,10 @@
     "name": "Cinderfern Current Arbitration",
     "complexity": "hard",
     "createdAt": "08.12.2026"
+  },
+  {
+    "name": "Lumenfrost Tide Choreography",
+    "complexity": "medium",
+    "createdAt": "08.12.2026"
   }
 ]
