@@ -943,5 +943,10 @@
     "name": "Opalcurrent Weir Balancing",
     "complexity": "medium",
     "createdAt": "07.12.2026"
+  },
+  {
+    "name": "Cinderfern Current Arbitration",
+    "complexity": "hard",
+    "createdAt": "08.12.2026"
   }
 ]
