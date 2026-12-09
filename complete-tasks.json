@@ -958,5 +958,10 @@
     "name": "Hollowfern Current Reconciliation",
     "complexity": "medium",
     "createdAt": "08.12.2026"
+  },
+  {
+    "name": "Emberglass Meridian Rebalancing",
+    "complexity": "hard",
+    "createdAt": "09.12.2026"
   }
 ]
