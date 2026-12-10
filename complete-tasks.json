@@ -963,5 +963,10 @@
     "name": "Emberglass Meridian Rebalancing",
     "complexity": "hard",
     "createdAt": "09.12.2026"
+  },
+  {
+    "name": "Threnody Lattice Reconfiguration",
+    "complexity": "hard",
+    "createdAt": "10.12.2026"
   }
 ]
