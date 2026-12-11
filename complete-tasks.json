@@ -968,5 +968,10 @@
     "name": "Threnody Lattice Reconfiguration",
     "complexity": "hard",
     "createdAt": "10.12.2026"
+  },
+  {
+    "name": "Nightjar Tollway Tiling",
+    "complexity": "hard",
+    "createdAt": "11.12.2026"
   }
 ]
