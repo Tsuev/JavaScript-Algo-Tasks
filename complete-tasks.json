@@ -973,5 +973,10 @@
     "name": "Nightjar Tollway Tiling",
     "complexity": "hard",
     "createdAt": "11.12.2026"
+  },
+  {
+    "name": "Vesperwick Glyph Compaction",
+    "complexity": "hard",
+    "createdAt": "12.12.2026"
   }
 ]
