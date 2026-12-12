@@ -978,5 +978,10 @@
     "name": "Vesperwick Glyph Compaction",
     "complexity": "hard",
     "createdAt": "12.12.2026"
+  },
+  {
+    "name": "Kestrelwick Cipher Weaving",
+    "complexity": "hard",
+    "createdAt": "12.12.2026"
   }
 ]
