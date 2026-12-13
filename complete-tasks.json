@@ -983,5 +983,10 @@
     "name": "Kestrelwick Cipher Weaving",
     "complexity": "hard",
     "createdAt": "12.12.2026"
+  },
+  {
+    "name": "Nimblethorn Root Grafting",
+    "complexity": "medium",
+    "createdAt": "13.12.2026"
   }
 ]
