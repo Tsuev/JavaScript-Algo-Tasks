@@ -993,5 +993,10 @@
     "name": "Siltquay Cargo Rebalancing",
     "complexity": "hard",
     "createdAt": "15.12.2026"
+  },
+  {
+    "name": "Tideglass Sluice Sequencing",
+    "complexity": "medium",
+    "createdAt": "15.12.2026"
   }
 ]
