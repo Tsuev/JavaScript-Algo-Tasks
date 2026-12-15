@@ -988,5 +988,10 @@
     "name": "Nimblethorn Root Grafting",
     "complexity": "medium",
     "createdAt": "13.12.2026"
+  },
+  {
+    "name": "Siltquay Cargo Rebalancing",
+    "complexity": "hard",
+    "createdAt": "15.12.2026"
   }
 ]
