@@ -1013,5 +1013,10 @@
     "name": "Sablehook Mooring Allocation",
     "complexity": "medium",
     "createdAt": "16.12.2026"
+  },
+  {
+    "name": "Thornwick Beacon Harmonization",
+    "complexity": "hard",
+    "createdAt": "16.12.2026"
   }
 ]
