@@ -998,5 +998,10 @@
     "name": "Tideglass Sluice Sequencing",
     "complexity": "medium",
     "createdAt": "15.12.2026"
+  },
+  {
+    "name": "Frostwillow Lantern Weaving",
+    "complexity": "hard",
+    "createdAt": "16.12.2026"
   }
 ]
