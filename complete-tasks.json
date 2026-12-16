@@ -1003,5 +1003,10 @@
     "name": "Frostwillow Lantern Weaving",
     "complexity": "hard",
     "createdAt": "16.12.2026"
+  },
+  {
+    "name": "Cinderpost Parcel Staging",
+    "complexity": "hard",
+    "createdAt": "16.12.2026"
   }
 ]
