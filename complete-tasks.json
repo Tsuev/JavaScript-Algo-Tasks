@@ -1028,5 +1028,10 @@
     "name": "Chimefall Chord Ordering",
     "complexity": "hard",
     "createdAt": "17.12.2026"
+  },
+  {
+    "name": "Harrowfen Signal Compaction",
+    "complexity": "medium",
+    "createdAt": "17.12.2026"
   }
 ]
