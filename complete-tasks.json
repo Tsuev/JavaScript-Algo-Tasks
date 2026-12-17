@@ -1018,5 +1018,10 @@
     "name": "Thornwick Beacon Harmonization",
     "complexity": "hard",
     "createdAt": "16.12.2026"
+  },
+  {
+    "name": "Amberwick Lantern Auction Clearing",
+    "complexity": "hard",
+    "createdAt": "17.12.2026"
   }
 ]
