@@ -1023,5 +1023,10 @@
     "name": "Amberwick Lantern Auction Clearing",
     "complexity": "hard",
     "createdAt": "17.12.2026"
+  },
+  {
+    "name": "Chimefall Chord Ordering",
+    "complexity": "hard",
+    "createdAt": "17.12.2026"
   }
 ]
