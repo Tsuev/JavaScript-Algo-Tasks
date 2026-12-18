@@ -1033,5 +1033,10 @@
     "name": "Harrowfen Signal Compaction",
     "complexity": "medium",
     "createdAt": "17.12.2026"
+  },
+  {
+    "name": "Wrenfield Lantern Compaction",
+    "complexity": "medium",
+    "createdAt": "18.12.2026"
   }
 ]
