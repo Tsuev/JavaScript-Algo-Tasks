@@ -1038,5 +1038,10 @@
     "name": "Wrenfield Lantern Compaction",
     "complexity": "medium",
     "createdAt": "18.12.2026"
+  },
+  {
+    "name": "Mistbell Carousel Rebalancing",
+    "complexity": "medium",
+    "createdAt": "18.12.2026"
   }
 ]
