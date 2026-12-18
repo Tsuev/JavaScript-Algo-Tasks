@@ -1043,5 +1043,10 @@
     "name": "Mistbell Carousel Rebalancing",
     "complexity": "medium",
     "createdAt": "18.12.2026"
+  },
+  {
+    "name": "Marmot Burrow Sandbag Placement",
+    "complexity": "medium",
+    "createdAt": "18.12.2026"
   }
 ]
