@@ -1058,5 +1058,10 @@
     "name": "Thornquay Sluice Metering",
     "complexity": "medium",
     "createdAt": "19.12.2026"
+  },
+  {
+    "name": "Hollowspire Parcel Locking",
+    "complexity": "medium",
+    "createdAt": "19.12.2026"
   }
 ]
