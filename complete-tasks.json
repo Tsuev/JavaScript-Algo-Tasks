@@ -1063,5 +1063,10 @@
     "name": "Hollowspire Parcel Locking",
     "complexity": "medium",
     "createdAt": "19.12.2026"
+  },
+  {
+    "name": "Quillfen Signal Harmonization",
+    "complexity": "medium",
+    "createdAt": "20.12.2026"
   }
 ]
