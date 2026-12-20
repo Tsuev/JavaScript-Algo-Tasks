@@ -1068,5 +1068,10 @@
     "name": "Quillfen Signal Harmonization",
     "complexity": "medium",
     "createdAt": "20.12.2026"
+  },
+  {
+    "name": "Fennelwick Parcel Inversion",
+    "complexity": "medium",
+    "createdAt": "20.12.2026"
   }
 ]
