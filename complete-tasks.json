@@ -1078,5 +1078,10 @@
     "name": "Sparrowfield Millstone Ordering",
     "complexity": "medium",
     "createdAt": "20.12.2026"
+  },
+  {
+    "name": "Crater Rim Collapse Rounds",
+    "complexity": "medium",
+    "createdAt": "21.12.2026"
   }
 ]
