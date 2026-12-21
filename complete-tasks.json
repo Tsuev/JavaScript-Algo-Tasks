@@ -1083,5 +1083,10 @@
     "name": "Crater Rim Collapse Rounds",
     "complexity": "medium",
     "createdAt": "21.12.2026"
+  },
+  {
+    "name": "Frostquill Lattice Folding",
+    "complexity": "medium",
+    "createdAt": "21.12.2026"
   }
 ]
