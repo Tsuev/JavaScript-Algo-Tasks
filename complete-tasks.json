@@ -1088,5 +1088,10 @@
     "name": "Frostquill Lattice Folding",
     "complexity": "medium",
     "createdAt": "21.12.2026"
+  },
+  {
+    "name": "Glimmerquill Beacon Coalescing",
+    "complexity": "hard",
+    "createdAt": "22.12.2026"
   }
 ]
