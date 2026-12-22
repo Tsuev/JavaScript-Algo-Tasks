@@ -1098,5 +1098,10 @@
     "name": "Cindermoth Ledger Folding",
     "complexity": "hard",
     "createdAt": "22.12.2026"
+  },
+  {
+    "name": "Mistharrow Lantern Coupling",
+    "complexity": "medium",
+    "createdAt": "22.12.2026"
   }
 ]
