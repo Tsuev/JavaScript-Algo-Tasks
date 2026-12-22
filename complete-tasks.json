@@ -1093,5 +1093,10 @@
     "name": "Glimmerquill Beacon Coalescing",
     "complexity": "hard",
     "createdAt": "22.12.2026"
+  },
+  {
+    "name": "Cindermoth Ledger Folding",
+    "complexity": "hard",
+    "createdAt": "22.12.2026"
   }
 ]
