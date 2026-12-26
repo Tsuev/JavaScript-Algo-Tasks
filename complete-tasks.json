@@ -1128,5 +1128,10 @@
     "name": "Oakenbell Ferry Tide Balancing",
     "complexity": "medium",
     "createdAt": "26.12.2026"
+  },
+  {
+    "name": "Hollowmere Lantern Pairing",
+    "complexity": "medium",
+    "createdAt": "26.12.2026"
   }
 ]
