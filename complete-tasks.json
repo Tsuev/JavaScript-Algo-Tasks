@@ -1123,5 +1123,10 @@
     "name": "Sunspot Cluster Labeling",
     "complexity": "medium",
     "createdAt": "25.12.2026"
+  },
+  {
+    "name": "Oakenbell Ferry Tide Balancing",
+    "complexity": "medium",
+    "createdAt": "26.12.2026"
   }
 ]
