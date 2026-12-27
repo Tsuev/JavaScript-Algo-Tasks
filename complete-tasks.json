@@ -1143,5 +1143,10 @@
     "name": "Culvert Bellows Tuning",
     "complexity": "medium",
     "createdAt": "27.12.2026"
+  },
+  {
+    "name": "Foxglove Dovetail Bracing",
+    "complexity": "hard",
+    "createdAt": "27.12.2026"
   }
 ]
