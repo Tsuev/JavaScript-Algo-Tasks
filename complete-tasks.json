@@ -1133,5 +1133,10 @@
     "name": "Hollowmere Lantern Pairing",
     "complexity": "medium",
     "createdAt": "26.12.2026"
+  },
+  {
+    "name": "Nettlebrook Tessera Annealing",
+    "complexity": "medium",
+    "createdAt": "27.12.2026"
   }
 ]
