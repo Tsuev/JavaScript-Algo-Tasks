@@ -1148,5 +1148,10 @@
     "name": "Foxglove Dovetail Bracing",
     "complexity": "hard",
     "createdAt": "27.12.2026"
+  },
+  {
+    "name": "Quillspire Beacon Derangement",
+    "complexity": "hard",
+    "createdAt": "28.12.2026"
   }
 ]
