@@ -1158,5 +1158,10 @@
     "name": "Brine Pool Stratification",
     "complexity": "medium",
     "createdAt": "29.12.2026"
+  },
+  {
+    "name": "Glassfern Ledger Compaction",
+    "complexity": "hard",
+    "createdAt": "29.12.2026"
   }
 ]
