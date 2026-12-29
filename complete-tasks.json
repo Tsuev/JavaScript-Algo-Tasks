@@ -1153,5 +1153,10 @@
     "name": "Quillspire Beacon Derangement",
     "complexity": "hard",
     "createdAt": "28.12.2026"
+  },
+  {
+    "name": "Brine Pool Stratification",
+    "complexity": "medium",
+    "createdAt": "29.12.2026"
   }
 ]
