@@ -1168,5 +1168,10 @@
     "name": "Quarry Sled Convoy Balancing",
     "complexity": "hard",
     "createdAt": "30.12.2026"
+  },
+  {
+    "name": "Mistpine Tessera Routing",
+    "complexity": "hard",
+    "createdAt": "30.12.2026"
   }
 ]
