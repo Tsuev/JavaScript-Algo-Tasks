@@ -1163,5 +1163,10 @@
     "name": "Glassfern Ledger Compaction",
     "complexity": "hard",
     "createdAt": "29.12.2026"
+  },
+  {
+    "name": "Quarry Sled Convoy Balancing",
+    "complexity": "hard",
+    "createdAt": "30.12.2026"
   }
 ]
