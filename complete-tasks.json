@@ -1173,5 +1173,10 @@
     "name": "Mistpine Tessera Routing",
     "complexity": "hard",
     "createdAt": "30.12.2026"
+  },
+  {
+    "name": "Cobalt Cicada Emergence Ordering",
+    "complexity": "hard",
+    "createdAt": "31.12.2026"
   }
 ]
