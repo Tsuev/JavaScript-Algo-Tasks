@@ -1178,5 +1178,10 @@
     "name": "Cobalt Cicada Emergence Ordering",
     "complexity": "hard",
     "createdAt": "31.12.2026"
+  },
+  {
+    "name": "Brinequill Lattice Folding",
+    "complexity": "hard",
+    "createdAt": "31.12.2026"
   }
 ]
