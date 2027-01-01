@@ -1193,5 +1193,10 @@
     "name": "Amberline Cipher Rebracketing",
     "complexity": "medium",
     "createdAt": "01.01.2027"
+  },
+  {
+    "name": "Mirelight Beacon Decommissioning",
+    "complexity": "hard",
+    "createdAt": "01.01.2027"
   }
 ]
