@@ -1183,5 +1183,10 @@
     "name": "Brinequill Lattice Folding",
     "complexity": "hard",
     "createdAt": "31.12.2026"
+  },
+  {
+    "name": "Tidewick Cistern Metering",
+    "complexity": "medium",
+    "createdAt": "01.01.2027"
   }
 ]
