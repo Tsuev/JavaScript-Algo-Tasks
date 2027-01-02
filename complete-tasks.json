@@ -1203,5 +1203,10 @@
     "name": "Corona Arc Covering",
     "complexity": "medium",
     "createdAt": "02.01.2027"
+  },
+  {
+    "name": "Nightbloom Span Arbitration",
+    "complexity": "medium",
+    "createdAt": "02.01.2027"
   }
 ]
